@@ -5,9 +5,10 @@ const DestinationScreen = () => {
   return (
     <View style={{ flex: 1, alignItems: "center", justifyContent: "center" }}>
       <TrueSheet
-        detents={[0.1, 0.5]}
+        detents={[0.2, 0.5]}
         initialDetentIndex={0}
-        dimmedDetentIndex={1}
+        dimmed={false}
+        backgroundColor="red"
       />
     </View>
   );
